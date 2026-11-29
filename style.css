@@ -1,0 +1,386 @@
+
+/* Estilo geral */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #e5e5e5;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e menu */
+
+header {
+    background-color: #1c1c1c;
+    padding: 20px 8%;
+    border-bottom: 2px solid #4b5320;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    color: #a3b18a;
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a3b18a;
+}
+
+/* Conteúdo principal */
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #a3b18a;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 25px;
+    color: #a3b18a;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #a3b18a;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* Apresentação e foto */
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 50px 20px;
+    border-bottom: 1px solid #4b5320;
+}
+
+.foto {
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+    border-radius: 50%;
+    border: 4px solid #4b5320;
+}
+
+.introducao h1 {
+    font-size: 40px;
+}
+
+.introducao h2 {
+    font-size: 20px;
+    color: #e5e5e5;
+}
+
+.introducao p {
+    color: #a3b18a;
+}
+
+/* Sobre mim */
+
+.sobre {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-left: 4px solid #4b5320;
+    border-radius: 8px;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #1c1c1c;
+    border: 1px solid #4b5320;
+    border-radius: 8px;
+    padding: 20px;
+    position: relative;
+}
+
+.card h2 {
+    font-size: 22px;
+}
+
+.card:hover {
+    background-color: #25291c;
+    top: -4px;
+}
+
+/* Tecnologias */
+
+.tecnologias {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tecnologias li {
+    background-color: #25291c;
+    color: #c5ceb4;
+    border: 1px solid #4b5320;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+
+.tecnologias li:hover {
+    background-color: #4b5320;
+    color: white;
+}
+
+/* Tabela de cursos e certificados */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1c1c1c;
+}
+
+th {
+    background-color: #4b5320;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #4b5320;
+    padding: 15px;
+    text-align: left;
+}
+
+tr:hover {
+    background-color: #25291c;
+}
+
+/* Botões */
+
+.botao, button {
+    display: inline-block;
+    background-color: #4b5320;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.botao:hover, button:hover {
+    background-color: #626b36;
+}
+
+/* Formulário */
+
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #1c1c1c;
+    border: 1px solid #4b5320;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    color: #a3b18a;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    background-color: #121212;
+    color: #e5e5e5;
+    border: 1px solid #4b5320;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    background-color: #25291c;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+#resultado {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #1c1c1c;
+    border-top: 2px solid #4b5320;
+    text-align: center;
+    padding: 25px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 15px 0;
+}
+
+.redes a {
+    color: #a3b18a;
+    text-decoration: none;
+}
+
+.redes a:hover {
+    color: white;
+}
+
+/* Animação da foto */
+
+@keyframes entradaFoto {
+    0% {
+        top: -15px;
+    }
+
+    100% {
+        top: 0;
+    }
+}
+
+.foto {
+    position: relative;
+    animation-name: entradaFoto;
+    animation-duration: 1s;
+}
+
+/* Responsividade para tablets */
+
+@media (max-width: 900px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .introducao h1 {
+        font-size: 30px;
+    }
+
+    .apresentacao {
+        gap: 25px;
+    }
+
+    .foto {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* Responsividade para celulares */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    main {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 10px;
+    }
+
+    .introducao h1 {
+        font-size: 28px;
+    }
+
+    .introducao h2 {
+        font-size: 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .tecnologias {
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
